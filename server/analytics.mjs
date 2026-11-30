@@ -14,6 +14,8 @@ const ACTIVE_MS = 90_000
 const SESSION_MS = 8 * 60 * 60 * 1000
 
 const PUBLIC_ORIGINS = new Set([
+  'https://pephelia.site',
+  'https://www.pephelia.site',
   'https://aaaa-web-deploy.github.io',
   'https://pephelia.103.161.35.238.sslip.io',
 ])
